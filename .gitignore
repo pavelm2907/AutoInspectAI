@@ -1,0 +1,38 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Models, training data, and local generated outputs
+models/*
+!models/README.md
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.onnx
+ml/datasets/
+ml/runs/
+datasets/
+runs/
+imports/
+backups/
+*.dump
+*.backup
+*.zip
+*.log
+# Private source data; public seed CSV is handled separately
+real_ner*.jsonl
+annotation_trial*.jsonl
+ner_errors*.json

@@ -1,0 +1,11 @@
+# Only runtime source and dependency manifest are needed to build the image.
+**
+!Dockerfile
+!requirements.txt
+!backend/
+!backend/**
+!frontend/
+!frontend/**
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/**/.env*

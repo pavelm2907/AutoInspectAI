@@ -1,0 +1,2 @@
+-- Historical supplement is already present in the full export of 1061 tariffs.
+-- Intentionally no INSERT: preserve the supplied snapshot.

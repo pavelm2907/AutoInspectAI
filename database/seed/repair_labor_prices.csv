@@ -1,0 +1,1062 @@
+provider,source_url,category,operation_name,price_kind,price_min,price_max,source_price,unit_note,checked_on,city,currency
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Антикоррозийная обработка,Бизнесс-класс,from,1000.00,NULL,от 1000 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Антикоррозийная обработка,Большие рамные внедорожники,from,1100.00,NULL,от 1100 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Антикоррозийная обработка,Кроссоверы,from,900.00,NULL,от 900 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Антикоррозийная обработка,Легковые автомобили,from,800.00,NULL,от 800 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Антикоррозийная обработка,Микроавтобусы до 5.3 метров,from,1100.00,NULL,от 1100 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Антикоррозийная обработка,Микроавтобусы от 5.3 метров,from,1200.00,NULL,от 1200 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Антикоррозийная обработка,Минивены,from,940.00,NULL,от 940 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Антикоррозийная обработка,Рамные внедорожники,from,1050.00,NULL,от 1050 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Покраска автомобиля,Бампера,from,320.00,NULL,от 320 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Покраска автомобиля,Двери,from,390.00,NULL,от 390 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Покраска автомобиля,Крылья,from,390.00,NULL,от 390 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Покраска автомобиля,Крыша,from,600.00,NULL,от 600 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Покраска автомобиля,Крышка багажника,from,440.00,NULL,от 440 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Покраска автомобиля,Крышка капота,from,460.00,NULL,от 460 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Покраска автомобиля,Покраска автомобиля полностью,from,5500.00,NULL,от 5500 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Покраска автомобиля,Полировка кузова глубокая со снятием повреждённого слоя лака,from,450.00,NULL,от 450 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Покраска автомобиля,Полировка кузова стандарт,from,400.00,NULL,от 400 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Покраска автомобиля,Полировка фар,from,60.00,NULL,от 60 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Покраска автомобиля,Пороги,from,390.00,NULL,от 390 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Ремонт бамперов,Ремонт заднего бампера,from,150.00,NULL,от 150 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Ремонт бамперов,Ремонт переднего бампера,from,150.00,NULL,от 150 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Стапельные работы,Восстановление геометрии кузова,from,950.00,NULL,от 950 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Стапельные работы,Проверка геометрии кузова,from,290.00,NULL,от 290 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Стапельные работы,Проверка контрольных точек кузова,from,290.00,NULL,от 290 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Стапельные работы,Ремонт на стапеле,from,700.00,NULL,от 700 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Стапельные работы,Ремонт перевертышей,from,2310.00,NULL,от 2310 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Стапельные работы,Установка на стапель,from,300.00,NULL,от 300 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Стапельные работы,Устранение перекоса кузова,from,1050.00,NULL,от 1050 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Стапельные работы,Устранение перекоса средней сложности,from,1920.00,NULL,от 1920 BYN,,2026-12-04,Минск,BYN
+RS-Auto,https://rs-auto.by/kuzovnoj-remont,Стапельные работы,Устранение сложного перекоса,from,2930.00,NULL,от 2930 BYN,,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Легковые: диагностика и настройка,Дефектовка насос-форсунки,listed,40.00,NULL,40,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Легковые: диагностика и настройка,Дефектовка форсунки Common Rail,listed,30.00,NULL,30,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Легковые: диагностика и настройка,Дефектовка форсунки Common Rail PIEZO,listed,30.00,NULL,30,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Легковые: диагностика и настройка,Диагностика механической форсунки,listed,5.00,NULL,5,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Легковые: диагностика и настройка,Диагностика насос-форсунки,listed,20.00,NULL,20,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Легковые: диагностика и настройка,Диагностика форсунки Common Rail,listed,20.00,NULL,20,за узел,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена ступицы,range,100.00,180.00,100-180,,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Легковые: диагностика и настройка,Диагностика форсунки PIEZO,listed,20.00,NULL,20,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Легковые: диагностика и настройка,Присвоение кода Common Rail,listed,40.00,NULL,40,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Легковые: диагностика и настройка,Регулировка Common Rail,listed,80.00,NULL,80,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Легковые: диагностика и настройка,Регулировка форсунки Common Rail PIEZO,listed,80.00,NULL,80,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,Восстановительный ремонт насос-форсунки,listed,200.00,NULL,200,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,Восстановительный ремонт форсунки Common Rail,listed,250.00,NULL,250,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,Восстановительный ремонт форсунки Common Rail (грузовой),listed,330.00,NULL,330,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,Восстановительный ремонт форсунки Common Rail PIEZO,listed,350.00,NULL,350,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,Ремонт Common Rail PIEZO,listed,130.00,NULL,130,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,"Ремонт Common Rail, грузовые",listed,130.00,NULL,130,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,"Ремонт Common Rail, легковые",listed,120.00,NULL,120,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,Ремонт грузовой насос-форсунки,listed,160.00,NULL,160,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,Ремонт легковой насос-форсунки,listed,150.00,NULL,150,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,Ремонт механической форсунки,listed,30.00,NULL,30,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,Ремонт насос-форсунки CAT C12–C18 / 30 серия,listed,210.00,NULL,210,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,Ремонт насос-форсунки Scania HPI,listed,200.00,NULL,200,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,Ремонт секции PLD,listed,130.00,NULL,130,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,Ремонт форсунки CAT C7/C9/3126/Navistar,listed,210.00,NULL,210,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Ремонт форсунок и секций,Ремонт электромагнитного клапана Scania HPI,listed,250.00,NULL,250,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Топливные насосы,Дефектовка насоса Common Rail,listed,150.00,NULL,150,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Топливные насосы,Дефектовка насоса HEUI,listed,150.00,NULL,150,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Топливные насосы,Проверка насоса Common Rail,listed,120.00,NULL,120,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Топливные насосы,Проверка насоса HEUI,listed,120.00,NULL,120,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Топливные насосы,"Ремонт ТНВД Common Rail, грузовой",listed,350.00,NULL,350,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Топливные насосы,"Ремонт ТНВД Common Rail, легковой",listed,350.00,NULL,350,за узел,2026-12-04,Минск,BYN
+TDI Service,https://tdi-service.by/price/ ; rewritten summary of https://ascenter.by/price/,Топливные насосы,Ремонт насоса активации Caterpillar,listed,500.00,NULL,500,за узел,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Диагностика автомобиля,Диагностика АКПП,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Диагностика автомобиля,Диагностика МКПП,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Диагностика автомобиля,Диагностика двигателей,from,40.00,NULL,от 40 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Диагностика автомобиля,Диагностика подвески в Минске,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Диагностика автомобиля,Диагностика системы охлаждения,from,40.00,NULL,от 40 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Диагностика автомобиля,Диагностика электрооборудования,from,40.00,NULL,от 40 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Диагностика автомобиля,Компьютерная диагностика двигателя,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Диагностика автомобиля,Компьютерная диагностика систем автомобиля,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Амортизатор,from,40.00,NULL,от 40 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Втулки стабилизатора,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Задний мост (редуктор),from,125.00,NULL,от 125 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,"Карданный вал, крестовина, шарниры",from,100.00,NULL,от 100 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Опора амортизатора,from,40.00,NULL,от 40 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Подшипник ступицы,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Пружина,from,40.00,NULL,от 40 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Пыльник внутреннего ШРУСа,from,100.00,NULL,от 100 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Пыльник наружного ШРУСа,from,100.00,NULL,от 100 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,"Пыльник, отбойник амортизатора",from,40.00,NULL,от 40 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Рычаг верхний,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Рычаг задний,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Рычаг нижний,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Рычаг передний,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Рычаг продольный,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Сайлентблок плавающий,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Сайлентблоки Н-образного рычага,from,100.00,NULL,от 100 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Сайлентблоки балки,from,200.00,NULL,от 200 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Сальник полуоси,from,100.00,NULL,от 100 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Стойки стабилизатора,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Задняя ходовая часть,Эластичная муфта кардана,from,100.00,NULL,от 100 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Замена фильтров и масел,Замена воздушного фильтра,from,10.00,NULL,от 10 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Замена фильтров и масел,Замена масла в АКПП,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Замена фильтров и масел,Замена масла в МКПП,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Замена фильтров и масел,Замена масла в заднем редукторе,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Замена фильтров и масел,Замена масла и фильтров бензинового двигателя,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Замена фильтров и масел,Замена масла и фильтров дизельного двигателя,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Замена фильтров и масел,Замена салонного фильтра,from,10.00,NULL,от 10 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Замена фильтров и масел,Замена топливного фильтра,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Замена фильтров и масел,Экспресс замена масла в двигателе,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Заправка и ремонт кондиционеров,"Диагностика систем кондиционирования, вентиляции и отопления",from,40.00,NULL,от 40 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Заправка и ремонт кондиционеров,Заправка автокондиционеров,from,35.00,NULL,от 35 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Заправка и ремонт кондиционеров,Ремонт автокондиционеров,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Шиномонтаж,Вулканизация шин,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Озонирование салона автомобиля,Озонирование внедорожников и микроавтобусов 30 минут,from,20.00,NULL,от 20 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Озонирование салона автомобиля,Озонирование легкового автомобиля 15 минут,from,10.00,NULL,от 10 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Амортизатор,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Втулки стабилизатора,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Опора амортизатора,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Подшипник ступицы,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Пружина,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Пыльник внутреннего ШРУСа,from,75.00,NULL,от 75 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Пыльник наружного ШРУСа,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,"Пыльник, отбойник амортизатора",from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Рычаг верхний задний,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Рычаг верхний передний,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Рычаг нижний задний,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Рычаг нижний передний,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Сайлентблоки переднего рычага,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Сайлентблоки подрамника,from,200.00,NULL,от 200 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Сальник полуоси,from,60.00,NULL,от 60 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Стойки стабилизатора,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Шаровая опора верхняя,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Передняя ходовая часть,Шаровая опора нижняя,from,35.00,NULL,от 35 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Проверка автомобиля перед покупкой,"Диагностика подвески, рулевого механизма, осмотр тормозной системы",from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Проверка автомобиля перед покупкой,Комплекс услуг по проверке автомобиля перед покупкой,from,125.00,NULL,от 125 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Проверка автомобиля перед покупкой,Компьютерная диагностика (зачитка кодов неисправности из памяти блока управления),from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Проверка автомобиля перед покупкой,"Осмотр течей технических жидкостей (охлаждающая жидкость, масло двигателя, масло гидроусилителя, масло коробки передач, тормозная жидкость, топливная система)",from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Проверка автомобиля перед покупкой,Проверка толщины лакокрасочного покрытия прибором,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Проверка герметичности (проверка на герметичность),Проверка герметичности («подсоса воздуха»),from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Проверка герметичности (проверка на герметичность),Проверка герметичности выпускной системы,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Проверка герметичности (проверка на герметичность),Проверка герметичности системы охлаждения,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Проверка герметичности (проверка на герметичность),Проверка герметичности топливной системы,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Развал-схождение 3D,Развал-схождение 3D 1 ось,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Развал-схождение 3D,Развал-схождение 3D 2 оси,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Развал-схождение 3D,Развал-схождение 3D джип,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Развал-схождение 3D,Развал-схождение 3D микроавтобус,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Развал-схождение 3D,Развал-схождение 3D минивэн,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт МКПП,Диагностика МКПП,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт МКПП,Замена КПП,from,250.00,NULL,от 250 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт МКПП,Замена масла в МКПП,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт МКПП,Замена сцепления,from,250.00,NULL,от 250 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт двигателя,Замена ГБЦ,from,750.00,NULL,от 750 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт двигателя,Замена ГРМ,from,160.00,NULL,от 160 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт двигателя,Замена клапанной крышки,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт двигателя,Замена масла в двигателе,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт двигателя,Замена маслосъемных колпачков,from,250.00,NULL,от 250 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт двигателя,Замена прокладки ГБЦ,from,750.00,NULL,от 750 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт двигателя,Замена прокладки поддона,from,250.00,NULL,от 250 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт двигателя,Замена цепи ГРМ,from,250.00,NULL,от 250 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт двигателя,Компьютерная диагностика двигателя,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт двигателя,Ремонт гибридных двигателей,from,250.00,NULL,от 250 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт двигателя,Ремонт двигателей,from,250.00,NULL,от 250 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт двигателя,Ультразвуковая чистка и проверка форсунок бензиновых двигателей,from,20.00,NULL,от 20 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт двигателя,Экспресс замена масла в двигателе,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт подвески,Диагностика подвески в Минске,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт подвески,Замена амортизатора в авто,from,40.00,NULL,от 40 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт подвески,Замена втулок стабилизаторов,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт подвески,Замена сайлентблоков подрамника,from,150.00,NULL,от 150 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт подвески,Замена сайлентблоков рычагов подвески,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт подвески,Замена стоек стабилизаторов,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт подвески,Замена ступичного подшипника,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт подвески,Замена шаровой опоры,from,35.00,NULL,от 35 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт подвески,Замена шруса,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт подвески,Замены рычага,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт рулевого управления,Замена масла в гидроусилителе руля,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт рулевого управления,Замена рулевого наконечника,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт рулевого управления,Замена рулевой рейки,from,200.00,NULL,от 200 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт рулевого управления,Замена рулевой тяги,from,35.00,NULL,от 35 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт рулевого управления,Замена рулевых крестовин,from,200.00,NULL,от 200 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт рулевого управления,Ремонт и замена гидроусилителя,from,75.00,NULL,от 75 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт рулевого управления,Ремонт рулевой рейки,from,350.00,NULL,от 350 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт системы охлаждения,Замена антифриза,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт системы охлаждения,Замена насоса охлаждения (помпы),from,75.00,NULL,от 75 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт системы охлаждения,Замена патрубков системы охлаждения,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт системы охлаждения,Замена радиатора охлаждения,from,100.00,NULL,от 100 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт системы охлаждения,Замена радиатора печки,from,300.00,NULL,от 300 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт системы охлаждения,Замена расширительного бачка,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт системы охлаждения,Замена термостата,from,40.00,NULL,от 40 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт системы охлаждения,Промывка системы охлаждения,from,100.00,NULL,от 100 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт тормозной системы,Замена главного тормозного цилиндра,from,75.00,NULL,от 75 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт тормозной системы,Замена тормозной жидкости,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт тормозной системы,Замена тормозных барабанов,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт тормозной системы,Замена тормозных дисков,from,75.00,NULL,от 75 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт тормозной системы,Замена тормозных колодок,from,35.00,NULL,от 35 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт тормозной системы,Замена тормозных трубок,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт тормозной системы,Замена тормозных цилиндров,from,100.00,NULL,от 100 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт тормозной системы,Замена тормозных шлангов,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт тормозной системы,Проточка тормозных дисков,from,100.00,NULL,от 100 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт тормозной системы,Ремонт стояночного тормозного механизма,from,100.00,NULL,от 100 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт тормозной системы,Ремонт суппортов,from,200.00,NULL,от 200 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт электрооборудования,Замена генератора,from,75.00,NULL,от 75 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт электрооборудования,Замена моторчика омывателя,from,40.00,NULL,от 40 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт электрооборудования,"Замена переключателей, приборов, датчиков, реле",from,40.00,NULL,от 40 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт электрооборудования,Замена стартера,from,60.00,NULL,от 60 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт электрооборудования,Ремонт ABS,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт электрооборудования,Ремонт генератора,from,60.00,NULL,от 60 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт электрооборудования,Ремонт и восстановление электропроводки автомобиля,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт электрооборудования,Ремонт омывателя стекла,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт электрооборудования,Ремонт стартера,from,60.00,NULL,от 60 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт электрооборудования,Ремонт стеклоочистителя,from,75.00,NULL,от 75 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт электрооборудования,Ремонт стеклоподъемника двери,from,75.00,NULL,от 75 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт электрооборудования,Ремонт электронной части двигателя,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Ремонт электрооборудования,Установка и ремонтирование аудиотехники,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена ГРМ,from,160.00,NULL,от 160 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена антифриза,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена воздушного фильтра,from,10.00,NULL,от 10 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена масла в АКПП,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена масла в МКПП,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена масла в гидроусилителе руля,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена масла в двигателе,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена масла в заднем редукторе,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена масляного фильтра,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена салонного фильтра,from,10.00,NULL,от 10 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена свечей зажигания,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена топливного фильтра,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена тормозной жидкости,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Замена цепи ГРМ,from,250.00,NULL,от 250 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Компьютерная диагностика двигателя,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Компьютерная диагностика систем автомобиля,from,30.00,NULL,от 30 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Техническое обслуживание автомобиля,Экспресс замена масла в двигателе,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Tony Motors,https://tonymotors.by/tseny/,Экспресс замена масла,Экспресс замена масла в двигателе,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Диагностика двигателя,Заводка автомобиля,from,40.00,NULL,от 40 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Диагностика двигателя,Замер компрессии (4 цилиндра),from,35.00,NULL,от 35 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Диагностика двигателя,Компьютерная диагностика двигателя,from,40.00,NULL,от 40 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Диагностика двигателя,Прочтение истории эксплуатации БМВ,from,40.00,NULL,от 40 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Диагностика двигателя,Ремонт инжекторных систем,from,20.00,NULL,от 20 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Диагностика двигателя,Сброс сервисных интервалов,from,5.00,NULL,от 5 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Диагностика двигателя,Чистка топливной системы (аппаратная),from,120.00,NULL,от 120 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Диагностика двигателя,Электротехнический ремонт,from,10.00,NULL,от 10 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Замена масла и технических жидкостей,Стоимость работ по замене масла,from,33.00,NULL,от 33 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Замена масла и технических жидкостей,Стоимость работ по замене масла в АКПП,from,50.00,NULL,от 50 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Замена масла и технических жидкостей,"Стоимость работ по замене масла в КПП. мостах, раздаточных коробках",from,33.00,NULL,от 33 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Обслуживание кондиционеров,Диагностика кондиционера,from,33.00,NULL,от 33 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Обслуживание кондиционеров,Замена испарителя,from,120.00,NULL,от 120 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Обслуживание кондиционеров,Замена подшипника муфты кондиционера,from,80.00,NULL,от 80 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Обслуживание кондиционеров,Замена радиатора кондиционера,from,80.00,NULL,от 80 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Обслуживание кондиционеров,Замена уплотнительных частей системы кондиционирования,from,10.00,NULL,от 10 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Обслуживание кондиционеров,Замена электромагнитной муфты компрессора кондиционера,from,80.00,NULL,от 80 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Обслуживание кондиционеров,Заправка кондиционера,from,20.00,NULL,от 20 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Обслуживание кондиционеров,Поиск утечки хладагента,from,20.00,NULL,от 20 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Обслуживание кондиционеров,Ремонт электрической части системы кондиционирования,from,30.00,NULL,от 30 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Аппаратная мойка ГБЦ и деталей двигателя,from,30.00,NULL,от 30 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Диагностика подвески,listed,33.00,NULL,33 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена КПП,from,350.00,NULL,от 350 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена ШРУСа,from,80.00,NULL,от 80 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена карданного вала,from,60.00,NULL,от 60 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,"Замена колодок с электронным ""ручником""",from,55.00,NULL,от 55 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена маслосъемных колпачков,from,180.00,NULL,от 180 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена подшипников ступичных и опорных,from,80.00,NULL,от 80 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена прокладки клапанной крышки,from,50.00,NULL,от 50 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена прокладки под ГБЦ,from,1000.00,NULL,от 1000 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена пыльника ШРУСа,from,80.00,NULL,от 80 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена ремня ГРМ и роликов,from,180.00,NULL,от 180 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена рулевого наконечника,from,20.00,NULL,от 20 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена рычагов подвески,from,60.00,NULL,от 60 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена сайлентблоков,from,60.00,NULL,от 60 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена стартера / генератора,from,70.00,NULL,от 70 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена стойки стабилизатора,from,20.00,NULL,от 20 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена сцепления,from,350.00,NULL,от 350 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена тормознах колодок (дисковых),from,33.00,NULL,от 33 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена тормозных дисков (пара),listed,60.00,NULL,60 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена тормозных колодок (барабанных),from,75.00,NULL,от 75 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена цепи ГРМ,from,350.00,NULL,от 350 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Замена шаровой опоры,from,40.00,NULL,от 40 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Проверка натяжения цепи ГРМ,from,40.00,NULL,от 40 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Промывка радиатора печки,from,120.00,NULL,от 120 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Ремонт стартера/генератора,from,60.00,NULL,от 60 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Ремонт суппортов (без стоимости ремкомплекта),from,60.00,NULL,от 60 руб.,,2026-12-04,Минск,BYN
+Газ-Альтернатива,https://belgaz.com/price/,Ремонт двигателя и подвески,Сварочные работы по выхлопной системе,from,50.00,NULL,от 50 руб.,,2026-12-04,Минск,BYN
+Мегасервис,https://megaservice.by/,Популярные работы,3D Развал-схождение,from,35.00,NULL,от 35 BYN,,2026-12-04,Минск,BYN
+Мегасервис,https://megaservice.by/,Популярные работы,Диагностика подвески,listed,20.00,NULL,20 BYN,,2026-12-04,Минск,BYN
+Мегасервис,https://megaservice.by/,Популярные работы,Замена масла и фильтра,from,25.00,NULL,от 25 BYN,,2026-12-04,Минск,BYN
+Мегасервис,https://megaservice.by/,Популярные работы,Замена ремня ГРМ,from,130.00,NULL,от 130 BYN,,2026-12-04,Минск,BYN
+Мегасервис,https://megaservice.by/,Популярные работы,Замена тормозных колодок (ось),from,40.00,NULL,от 40 BYN,,2026-12-04,Минск,BYN
+Мегасервис,https://megaservice.by/,Популярные работы,Заправка кондиционера,listed,19.99,NULL,19.99 BYN,,2026-12-04,Минск,BYN
+Мегасервис,https://megaservice.by/,Популярные работы,Комплексный шиномонтаж,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Мегасервис,https://megaservice.by/,Популярные работы,Компьютерная диагностика,listed,30.00,NULL,30 BYN,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Диагностика выхлопной системы,range,40.00,60.00,40-60,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Замена выпускного коллектора,range,150.00,450.00,150-450,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Замена гофры,range,80.00,450.00,80-450,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Замена катализатора на пламегаситель,range,150.00,300.00,150-300,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Замена отдельных элементов выхлопной системы,range,50.00,100.00,50-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Замена приемной трубы глушителя,range,80.00,150.00,80-150,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Замена прокладки приемной трубы,range,80.00,150.00,80-150,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Замена резонатора,range,90.00,150.00,90-150,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Замена части глушителя,range,50.00,100.00,50-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Ремонт глушителя,range,60.00,300.00,60-300,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Ремонт кронштейна глушителя,range,50.00,120.00,50-120,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Сварка глушителя 1 шов,range,45.00,65.00,45-65,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Сварочные работы на выхлопной системе,range,45.00,160.00,45-160,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Выхлопная система,Удаление катализатора,range,150.00,300.00,150-300,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена ГБЦ,range,700.00,1300.00,700-1300,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена бензонасоса,range,100.00,350.00,100-350,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена впускного коллектора,range,160.00,450.00,160-450,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена выпускного коллектора,range,150.00,450.00,150-450,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена датчика положения коленвала,range,50.00,650.00,50-650,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена датчика положения распредвала,range,60.00,350.00,60-350,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена двигателя,range,1500.00,2500.00,1500-2500,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена клапанной крышки,range,80.00,200.00,80-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена масла в двигателе,range,30.00,50.00,30-50,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена маслосъёмных колпачков,range,400.00,1300.00,400-1300,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена масляного насоса,range,250.00,650.00,250-650,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена натяжителя приводного ремня,range,70.00,230.00,70-230,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена опоры (подушки) двигателя,range,70.00,250.00,70-250,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена переднего сальника коленвала,range,140.00,650.00,140-650,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена помпы (насоса) системы охлаждения,range,150.00,350.00,150-350,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена поршневых колец,range,1600.00,2900.00,1600-2900,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена приводного ремня,range,45.00,75.00,45-75,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена прокладки ГБЦ,range,700.00,1300.00,700-1300,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена прокладки впускного коллектора,range,160.00,450.00,160-450,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена прокладки выпускного коллектора,range,150.00,450.00,150-450,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена прокладки клапанной крышки,range,80.00,200.00,80-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена прокладки поддона,range,100.00,190.00,100-190,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена регулятора давления топлива,range,80.00,150.00,80-150,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена ремня ГРМ,range,300.00,650.00,300-650,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена ремня генератора,range,45.00,75.00,45-75,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена ролика приводного ремня,range,60.00,150.00,60-150,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена свечей зажигания (4 цилиндра),range,50.00,80.00,50-80,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена свечей накала (накаливания),range,80.00,200.00,80-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена стартера,range,120.00,400.00,120-400,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена топливного шланга,range,50.00,200.00,50-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена турбины,range,250.00,600.00,250-600,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена форсунок,range,150.00,400.00,150-400,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замена цепи ГРМ,range,400.00,950.00,400-950,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Замер компрессии в двигателе,range,100.00,280.00,100-280,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Компьютерная диагностика двигателя,range,30.00,50.00,30-50,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Промывка двигателя,range,70.00,120.00,70-120,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Регулировка клапанов,range,250.00,450.00,250-450,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Ремонт ГБЦ,range,650.00,900.00,650-900,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Ремонт двигателей,range,1100.00,2800.00,1100-2800,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Двигатель,Ремонт турбин,range,600.00,1000.00,600-1000,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Диагностика,Диагностика МКПП,range,45.00,70.00,45-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Диагностика,Диагностика автомобиля перед покупкой и продажей,range,60.00,150.00,60-150,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Диагностика,Диагностика выхлопной системы,range,40.00,60.00,40-60,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Диагностика,Диагностика двигателя,range,50.00,130.00,50-130,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Диагностика,Диагностика подвески,range,25.00,50.00,25-50,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Диагностика,Диагностика рулевого управления (осмотр),range,25.00,55.00,25-55,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Диагностика,Диагностика системы охлаждения,range,40.00,90.00,40-90,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Диагностика,Диагностика топливной системы,range,60.00,150.00,60-150,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Диагностика,Диагностика тормозной системы (осмотр),range,25.00,70.00,25-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Диагностика,Диагностика турбокомпрессора (турбины),range,50.00,90.00,50-90,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Диагностика,Диагностика электрооборудования (осмотр),range,35.00,50.00,35-50,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Диагностика,Компьютерная диагностика,range,30.00,50.00,30-50,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Диагностика подвески (ходовой части),range,25.00,50.00,25-50,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена внутреннего ШРУС,range,120.00,220.00,120-220,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена втулок стабилизатора,range,50.00,250.00,50-250,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена заднего амортизатора,range,80.00,200.00,80-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена наружного ШРУС,range,100.00,180.00,100-180,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена опорных подшипников,range,100.00,160.00,100-160,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена опоры амортизатора,range,100.00,160.00,100-160,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена переднего амортизатора,range,100.00,160.00,100-160,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена поворотного кулака,range,100.00,180.00,100-180,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена пружин,range,100.00,160.00,100-160,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена рычагов подвески,range,70.00,200.00,70-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена сайлентблоков рычагов,range,80.00,150.00,80-150,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена стоек стабилизатора,range,35.00,60.00,35-60,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена ступичного подшипника,range,100.00,180.00,100-180,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Подвеска,Замена шаровой опоры,range,50.00,90.00,50-90,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система охлаждения и отопления салона,Диагностика системы охлаждения,range,40.00,90.00,40-90,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система охлаждения и отопления салона,Замена антифриза,range,50.00,100.00,50-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система охлаждения и отопления салона,Замена патрубков,range,45.00,150.00,45-150,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система охлаждения и отопления салона,Замена помпы (насоса) системы охлаждения,range,150.00,350.00,150-350,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система охлаждения и отопления салона,Замена радиатора охлаждения,range,150.00,350.00,150-350,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система охлаждения и отопления салона,Замена радиатора печки,range,150.00,600.00,150-600,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система охлаждения и отопления салона,Замена расширительного бачка,range,40.00,70.00,40-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система охлаждения и отопления салона,Замена термостата,range,70.00,200.00,70-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система охлаждения и отопления салона,Промывка системы охлаждения,range,180.00,450.00,180-450,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Диагностика рулевого управления,range,25.00,55.00,25-55,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Замена бачка жидкости гидроусилителя,range,45.00,70.00,45-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Замена гидроусилителя,range,100.00,250.00,100-250,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Замена жидкости в гидроусилителе руля,range,40.00,65.00,40-65,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Замена ремня гидроусилителя руля,range,50.00,120.00,50-120,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Замена рулевого наконечника,range,35.00,80.00,35-80,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Замена рулевой колонки,range,250.00,600.00,250-600,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Замена рулевой рейки,range,250.00,500.00,250-500,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Замена рулевой тяги,range,50.00,90.00,50-90,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Замена шлангов гидроусилителя,range,100.00,300.00,100-300,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Ремонт гидравлической рулевой рейки,range,400.00,600.00,400-600,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Ремонт гидроусилителя,range,250.00,450.00,250-450,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Ремонт кардана рулевого вала,range,120.00,200.00,120-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Система рулевого управления,Ремонт шлангов гидроусилителя,range,160.00,350.00,160-350,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена воздушного фильтра,range,10.00,50.00,10-50,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена жидкости в гидроусилителе руля,range,40.00,65.00,40-65,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена масла МКПП,range,45.00,80.00,45-80,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена масла РКПП,range,45.00,70.00,45-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена масла в АКПП,range,140.00,250.00,140-250,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена масла в двигателе,range,30.00,50.00,30-50,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена масла в дифференциале,range,35.00,70.00,35-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена масла в мостах,range,35.00,70.00,35-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена масла в редукторе,range,35.00,70.00,35-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена масляного фильтра,range,20.00,30.00,20-30,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена натяжных роликов приводного ремня,range,45.00,120.00,45-120,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена охлаждающей жидкости (антифриза),range,50.00,100.00,50-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена приводного ремня,range,45.00,75.00,45-75,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена салонного фильтра,range,25.00,80.00,25-80,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена свечей зажигания (4 цилиндра),range,50.00,80.00,50-80,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена свечей накала (накаливания),range,80.00,200.00,80-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена топливного фильтра,range,40.00,90.00,40-90,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена тормозной жидкости,range,50.00,100.00,50-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Замена тормозных колодок дисковых,range,55.00,100.00,55-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Заправка и обслуживание кондиционера,range,45.00,600.00,45-600,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Снятие или установка защиты картера,range,25.00,60.00,25-60,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Техническое облуживание,Экспресс-замена масла,range,30.00,50.00,30-50,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Диагностика тормозной системы,range,25.00,70.00,25-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена вакуумного усилителя,range,250.00,450.00,250-450,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена главного тормозного цилиндра,range,100.00,200.00,100-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена колодок стояночного тормоза,range,100.00,150.00,100-150,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена тормозной жидкости,range,50.00,100.00,50-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена тормозных барабанов,range,50.00,100.00,50-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена тормозных дисков 1 ось,range,90.00,120.00,90-120,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена тормозных колодок барабанных задней оси,range,100.00,150.00,100-150,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена тормозных колодок задней оси дисковых,range,55.00,100.00,55-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена тормозных колодок передней оси,range,55.00,100.00,55-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена тормозных суппортов,range,40.00,60.00,40-60,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена тормозных трубок,range,80.00,180.00,80-180,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена тормозных цилиндров,range,60.00,100.00,60-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена тормозных шлангов,range,40.00,70.00,40-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Замена троса ручного тормоза,range,65.00,200.00,65-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Прокачка тормозной системы,range,50.00,100.00,50-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Проточка тормозных дисков (1 диск),range,35.00,75.00,35-75,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Ремонт ручного тормоза,range,120.00,200.00,120-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Ремонт стояночного тормоза,range,120.00,200.00,120-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Тормозная система,Ремонт тормозных суппортов (1-го поршневого),range,90.00,140.00,90-140,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Диагностика МКПП,range,45.00,70.00,45-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Замена АКПП,range,450.00,850.00,450-850,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Замена МКПП,range,400.00,850.00,400-850,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Замена выжимного подшипника,range,400.00,850.00,400-850,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Замена главного цилиндра сцепления,range,100.00,250.00,100-250,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Замена карданного вала,range,100.00,180.00,100-180,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Замена масла МКПП,range,45.00,80.00,45-80,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Замена масла в АКПП,range,140.00,250.00,140-250,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Замена масла в РКПП,range,45.00,70.00,45-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Замена масла в редукторе,range,35.00,70.00,35-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Замена полуоси,range,100.00,250.00,100-250,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Замена сцепления,range,400.00,850.00,400-850,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Ремонт МКПП,range,400.00,500.00,400-500,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Трансмиссия,Ремонт РКПП,range,350.00,550.00,350-550,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена генератора,range,120.00,450.00,120-450,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена датчика кислорода,range,50.00,250.00,50-250,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена датчика положения коленвала,range,50.00,650.00,50-650,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена датчика положения распредвала,range,60.00,350.00,60-350,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена датчика скорости,range,50.00,250.00,50-250,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена замка зажигания,range,150.00,400.00,150-400,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена катушки зажигания,range,45.00,100.00,45-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена ламп габаритных огней,range,15.00,100.00,15-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена лампы ближнего света,range,15.00,120.00,15-120,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена механизма стеклоочистителя,range,120.00,300.00,120-300,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена моторчика омывателя,range,70.00,100.00,70-100,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,"Замена приборов, переключателей, датчиков, реле",range,35.00,120.00,35-120,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена проводов высокого напряжения,range,35.00,70.00,35-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена ремня генератора,range,45.00,75.00,45-75,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена свечей зажигания (4 цилиндра),range,50.00,80.00,50-80,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена свечей накала,range,80.00,200.00,80-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена стартера,range,120.00,400.00,120-400,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена стеклоподъёмника,range,90.00,150.00,90-150,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена фар автомобиля,range,50.00,280.00,50-280,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Замена форсунки омывателя лобового стекла,range,25.00,70.00,25-70,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Компьютерная диагностика,range,30.00,50.00,30-50,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Ремонт генератора,range,150.00,450.00,150-450,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Ремонт и замена электропроводки,range,60.00,600.00,60-600,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Ремонт омывателя стекла,range,80.00,200.00,80-200,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Ремонт стартера,range,150.00,450.00,150-450,,2026-12-04,Минск,BYN
+Меркурий-Авто,https://merkuriauto.by/praic/,Электрооборудование,Ремонт стеклоподъёмника,range,90.00,150.00,90-150,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена крышки трамблера,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Турбовектор,https://turbovector.by/price/,Цены на ремонт турбин и доп услуги,Балансировка картриджа от турбокомпрессора,from,50.00,NULL,от 50 рублей,,2026-12-04,Минск,BYN
+Турбовектор,https://turbovector.by/price/,Цены на ремонт турбин и доп услуги,Диагностика турбин,from,10.00,NULL,от 10 рублей,,2026-12-04,Минск,BYN
+Турбовектор,https://turbovector.by/price/,Цены на ремонт турбин и доп услуги,Замена ремкомплекта турбин,from,150.00,NULL,от 150 рублей,,2026-12-04,Минск,BYN
+Турбовектор,https://turbovector.by/price/,Цены на ремонт турбин и доп услуги,Капитальный ремонт турбин,from,400.00,NULL,от 400 рублей,,2026-12-04,Минск,BYN
+Турбовектор,https://turbovector.by/price/,Цены на ремонт турбин и доп услуги,Настройка актуатора турбин,from,40.00,NULL,от 40 рублей,,2026-12-04,Минск,BYN
+Турбовектор,https://turbovector.by/price/,Цены на ремонт турбин и доп услуги,Настройка геометрии турбин,from,60.00,NULL,от 60 рублей,,2026-12-04,Минск,BYN
+Турбовектор,https://turbovector.by/price/,Цены на ремонт турбин и доп услуги,Проверка электронного клапана турбин,listed,20.00,NULL,20 рублей,,2026-12-04,Минск,BYN
+Турбовектор,https://turbovector.by/price/,Цены на ремонт турбин и доп услуги,Ремонт сервопривода турбокомпрессора,from,150.00,NULL,от 150 рублей,,2026-12-04,Минск,BYN
+Турбовектор,https://turbovector.by/price/,Цены на ремонт турбин и доп услуги,Ремонт турбины,from,80.00,NULL,от 80 рублей,,2026-12-04,Минск,BYN
+Турбовектор,https://turbovector.by/price/,Цены на ремонт турбин и доп услуги,Снятие/установка турбокомпрессора с авто,from,150.00,NULL,от 150 рублей,,2026-12-04,Минск,BYN
+Турбовектор,https://turbovector.by/price/,Цены на ремонт турбин и доп услуги,Чистка механизма измеряемой геометрии турбин (включая настройку турбины на стенде),from,150.00,NULL,от 150 рублей,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена ЭБУ,from,50.00,NULL,от 50 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена аккумулятора,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена антенны,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена бегунка распределителя зажигания,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена бендикса стартера,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена блока розжига ксенона,from,90.00,NULL,от 90 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена втулки стартера,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена втягивающего реле стартера,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена высоковольтных проводов зажигания,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена датчика Холла,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена датчика скорости,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена датчика температуры воздуха в салоне,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена диодного моста генератора,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена заднего светоотражателя,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена заднего фонаря,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена замка зажигания,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена звукового сигнала,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена и ремонт генератора,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена катушки зажигания,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена коммутатора зажигания,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена конденсатора зажигания,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена контактной группы замка зажигания,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена корректора фар,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена ламп освещения,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена лампы ближнего и дальнего света,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена личинки замка двери и зажигания,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена наконечника высоковольтного провода,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена наконечника катушки зажигания,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена направляющих стеклоподъемника,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена обгонной муфты генератора,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена основной фара,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,"Замена переключателей, приборов, датчиков, реле",from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена поворотника,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена подсветки панели приборов,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена подшипника генератора,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена прерывателя зажигания,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена противотуманной фары,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена регулятора напряжения генератора,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена реле,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена реле аварийной сигнализации,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена реле поворотов,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена реле стеклоочистителя,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена стартера,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена трамблера,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена фонаря освещения номерного знака,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена шкива генератора,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена щеткодержателя генератора,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Замена щеток стартера,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Поиск утечки тока,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Привязка блоков bsi к автомобилю,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Прошивка блоков управления,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Прошивка панели приборов,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Ремонт генераторов,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Ремонт замка зажигания,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Ремонт звукового сигнала,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,"Ремонт и замена блока комфорта bsi, bcm",from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Ремонт омывателя стекла,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Ремонт панели приборов,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Ремонт проводки автомобиля,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Ремонт стартера,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Ремонт стеклоочистителя,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Ремонт электрооборудования автомобиля,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Установка автомагнитолы,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Установка видеорегистратора,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Установка камеры заднего вида,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Установка парктроника,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Установка розетки фаркопа,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,Установка центрального замка,from,90.00,NULL,от 90 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Автоэлектрика,"Установка, отключение сигнализации",from,90.00,NULL,от 90 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена впускного коллектора,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена выпускного коллектора,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена глушителя целиком,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена гофры глушителя,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена задней банки глушителя,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена интеркулера,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена картриджа турбины,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена катализатора на пламегаситель,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена клапана ЕГР,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена клапана картерных газов,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена клапана насоса дополнительного воздуха,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена клапана турбины,from,90.00,NULL,от 90 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена крепления глушителя,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена лямбда-зонда,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена насоса дополнительного воздуха,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена прокладки впускного коллектора,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена прокладки выпускного коллектора,from,108.00,NULL,от 108 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена прокладки глушителя,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена расходомера воздуха,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена средней банки глушителя,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена трубки ЕГР,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена трубки турбины,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена трубы глушителя,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена турбины,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+BelStekloExpert,https://belstekloexpert.by/ceny/,Автостекла,Замена лобового стекла,from,100.00,NULL,от 100 BYN,,2026-12-06,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена фильтра AdBlue,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена фланца глушителя,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена хомутов глушителя,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина","Замена хомутов, резинок, подвесов",from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Замена электромагнитного клапана ЕГР,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Поиск утечек впуска,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Приварить крепление / крюк глушителя,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Программное отключение клапана EGR,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Программное отключение сажевого фильтра,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Програмное удаление катализатора,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Прокладки турбины,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Ремонт глушителя,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Ремонт турбины,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина","Сварка глушителя (устранение трещин, прогаров)",from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Сварка чугунного коллектора,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Снятие и установка выпускного коллектора,from,126.00,NULL,от 126 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Удаление катализатора,from,126.00,NULL,от 126 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Удаление сажевого фильтра,from,150.00,NULL,от 150 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Установка “обманки” лямбда-зонда (механическая),from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,"Впуск, выпуск и турбина",Чистка сажевого фильтра,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена клинового ремня,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена комплекта ГРМ,from,171.00,NULL,от 171 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена комплекта ГРМ с помпой,from,207.00,NULL,от 207 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена комплекта ремня генератора,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена комплекта цепи ГРМ,from,225.00,NULL,от 225 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена натяжителя ремня ГРМ,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена натяжителя ремня генератора,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена натяжителя цепи ГРМ,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена натяжителя цепи масляного насоса,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена натяжного ролика ремня ГРМ,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена обводного ролика ремня ГРМ,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена ремня ГРМ,from,171.00,NULL,от 171 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена ролика ремня генератора,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена ручейкового ремня,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена успокоителя цепи ГРМ,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена успокоителя цепи масляного насоса,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена цепи ГРМ,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,ГРМ и ремни,Замена цепи масляного насоса,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена блока управления двигателем,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена вкладышей коленвала,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена вкладышей распредвала,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена вкладышей шатунных,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена гидрокомпенсаторов,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена головки блока цилиндров,from,360.00,NULL,от 360 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена датчика положения коленвала,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена датчика положения распредвала,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена двигателя,from,540.00,NULL,от 540 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена защиты двигателя,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена клапана фазорегулятора,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена клапанной крышки,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена клапанов ГБЦ,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена коромысла,from,127.00,NULL,от 127 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена крышки маслозаливной горловины,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена масла в двигателе,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена маслосъемных колпачков,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена масляного насоса,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена направляющей щупа,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена направляющих клапана,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена поддона двигателя,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена подушек двигателя,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена поршневых колец,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена поршней,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена прокладки ГБЦ,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена прокладки клапанной крышки,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена прокладки поддона,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена распредвала,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена регулировочных шайб,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена ремонтного комплекта гильзы и поршня,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена сальника коленвала,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена сальника распредвала,from,108.00,NULL,от 108 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена сухарей,from,108.00,NULL,от 108 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена теплообменника,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена шатунов,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена шестерни балансирного вала,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена шестерни коленвала,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена шестерни масляного насоса,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена шестерни распредвала,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена шкива коленчатого вала,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Замена щупа,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Регулировка клапанов,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Ремонт ГБЦ,from,270.00,NULL,от 270 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Ремонт бензиновых двигателей,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Ремонт блока управления двигателем (ЭБУ),from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Ремонт гибридных двигателей,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Ремонт двигателя,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Ремонт дизельных двигателей,from,225.00,NULL,от 225 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Ремонт поддона,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Двигатель,Чип-тюнинг двигателя,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика АКПП,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика АКПП и МКПП,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика МКПП,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика бензиновых двигателей,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика выхлопной системы,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика генератора,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика гидроусилителя руля,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика дизельных двигателей,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика подвески,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,"Диагностика подвески, рулевого механизма, осмотр тормозной системы",from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика радиатора печки,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика рулевого управления,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика системы охлаждения,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика стартера,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика сцепления,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика тормозной системы,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Диагностика электрооборудования,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Комплекс услуг по проверке автомобиля перед покупкой,from,90.00,NULL,от 90 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Компьютерная диагностика автомобиля,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Компьютерная диагностика двигателя,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Осмотр кузова автомобиля на подъёмнике,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Полная диагностика двигателя,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Проверка катализатора эндоскопом,from,108.00,NULL,от 108 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Проверка компрессии,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Проверка толщины ЛКП,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Диагностика,Эндоскопия двигателя,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Антибактериальная обработка кондиционера,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Дезинфекция кондиционера,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Диагностика системы кондиционирования,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Диагностика системы отопления,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Замена блока управления климат-контролем,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Замена датчика давления кондиционера,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Замена испарителя,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Замена муфты компрессора кондиционера,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Замена осушителя,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Замена радиатора кондиционера,from,108.00,NULL,от 108 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Замена расширительного клапана кондиционера,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Замена регулирующего клапана компрессора кондиционера,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Замена реле кондиционера,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Замена ремня компрессора,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Замена трубки кондиционера,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Заправка УФ красителя (для выявления утечки фреона),from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Заправка автокондиционеров,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Обслуживание кондиционеров,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Озонирование салона автомобиля,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Промывка системы автокондиционера,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Ремонт автокондиционеров,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Ремонт компрессора кондиционера,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Ремонт осушителя (восстановление осушителя),from,48.00,NULL,от 48 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Ремонт трубок и шлангов,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Сварка трубок автомобильных кондиционеров,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Частичная заправка кондиционера,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кондиционер и отопление,Чистка системы кондиционирования,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Антикоррозийная обработка,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Аргонная сварка (за 1 см),from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена бампера,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена бачка омывателя,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена внутренней ручки двери,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена датчика уровня жидкости в бачке омывателя,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена жгута проводов двери,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена замка двери,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена замка капота,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена зеркала,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена капота,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена концевика двери,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена крыла,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена крышки зеркала,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена наружного зеркала,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена наружной ручки двери,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена насоса омывателя стекла,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена насоса омывателя фар,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена ограничителя двери,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена отбойника капота,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена подкрылка,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена расширителей арок,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена решетки бампера,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена ручки открывания капота,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена стекла зеркала,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена трапеции стеклоочистителя,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена троса замка двери,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена троса капота,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена уплотнителя двери,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена усилителя бампера,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Замена юбки бампера,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Ремонт обогрева стекла,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Кузовные работы,Ремонт стеклоподъемника двери,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена ШРУСа,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена амортизатора капота,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена амортизатора крышки багажника,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена амортизаторов,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена внутреннего шруса,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена втулок рессоры,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена втулок стабилизаторов,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена заднего ступичного подшипника,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена задней балки,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена маятникового рычага,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена н-образных рычагов,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена опорного подшипника,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена опоры амортизатора,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена отбойника амортизатора,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена плавающих сайлентблоков,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена пневмоподушки,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена пневмостойки,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена поворотного кулака,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена подвесного подшипника,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена подрамника подвески,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена подруливающего рычага,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена пружин подвески,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена пыльника ШРУСа,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена пыльника амортизатора,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена рессор подвески,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена рычага подвески,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена сайлентблока задней балки,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена сайлентблока редуктора,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена сайлентблоков,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена сайлентблоков подрамника,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена сайлентблоков рычагов подвески,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена стоек стабилизаторов,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена стойки амортизатора,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена стремянок рессор,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена ступицы,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена ступичного подшипника,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Замена шаровой опоры,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Ремонт задней балки,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Ремонт задней подвески,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Ремонт передней подвески,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Ремонт подвески,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Подвеска и ходовая,Ремонт рычагов,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена гидроусилителя руля,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена жидкости ГУРа,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена подрулевого переключателя,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена пыльника рулевой тяги,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена радиатора гидроусилителя руля,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена ремкомплекта ГУР,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена рулевого демпфера,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена рулевого кардана,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена рулевого наконечника,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена рулевой колонки,from,108.00,NULL,от 108 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена рулевой рейки,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена рулевых крестовин,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена рулевых наконечников,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена рулевых тяг,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена трубки ГУР,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена шкива ГУР,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Замена шлейфа подрулевого,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Осмотр рулевой рейки,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Очистка бачка жидкости ГУР,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Проверка развал-схождения,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Развал-схождение,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Ремонт гидроусилителя руля,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Ремонт рулевого управления,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Ремонт рулевой рейки,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Рулевое управление,Ремонт электроусилителя руля,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена антифриза,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена вискомуфты,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена воздушного патрубка,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена датчика температуры охлаждающей жидкости,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена датчика уровня охлаждающей жидкости,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена дополнительной электрической помпы,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена интеркулера,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена клапана печки,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена корпуса термостата,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+BelStekloExpert,https://belstekloexpert.by/ceny/,Автостекла,Замена бокового стекла,from,80.00,NULL,от 80 BYN,,2026-12-06,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена крепления радиатора,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена крышки расширительного бачка,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена масляного радиатора,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена масляного термостата,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена моторчика печки,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена насоса охлаждения,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена охлаждающей жидкости,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена патрубка картерных газов,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена патрубков системы охлаждения,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена помпы,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена прокладки помпы,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена прокладки термостата,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена прокладки трубки охлаждающей жидкости,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена радиатора клапана ЕГР,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена радиатора охлаждения,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена радиатора печки,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена расширительного бачка,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена резистора печки,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена ремкомплекта помпы,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена решетки радиатора,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена термостата,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена трубки радиатора,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена уплотнений радиатора печки,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Замена шкива помпы,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Промывка всей системы охлаждения,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Промывка радиатора печки,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Промывка системы охлаждения,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Ремонт Системы Охлаждения,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Ремонт замена заслонок печки,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Ремонт моторчика печки,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Снятие установка печки,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Удаление воздушной пробки из системы охлаждения,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Система охлаждения,Устранение утечки радиатора печки,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Диагностика подвески и ходовой части,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена топливной трубки,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена блока управления свечами накаливания,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена воздушного фильтра,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена датчика давления масла,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена датчика температуры масла,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена датчика уровня масла,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена клапана топливного фильтра,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена корпуса масляного фильтра,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена корпуса топливного фильтра,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена масла МКПП,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена масла в АКПП,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена масла в АКПП и МКПП,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена масла в МКПП,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена масла в вариаторе,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена масла в гидроусилителе руля,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена масла в двигателе и масляного фильтра,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена масла в заднем редукторе,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена масла в коробке DSG,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена масла в переднем редукторе,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена масла в раздаточной коробке,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена масла в редукторе,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена масляного фильтра,from,9.00,NULL,от 9 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена прокладки корпуса масляного фильтра,from,9.00,NULL,от 9 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена реле свечей накала,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена салонного фильтра,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена свечей зажигания,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена свечей накаливания,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена топливного фильтра,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена топливного фильтра на дизельном ДВС,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена тормозной жидкости с прокачкой системы,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Замена щеток стеклоочистителя,from,9.00,NULL,от 9 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Компьютерная диагностика систем автомобиля,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена топливного шланга обратки,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена топливной рампы,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,"Осмотр течей технических жидкостей (охлаждающая жидкость, масло двигателя, масло гидроусилителя, масло коробки передач, тормозная жидкость, топливная система)",from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Проверка состояния тормозной жидкости,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Проверка уровня масла в АКПП,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Проверка уровня масла в МКПП,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Промывка ДВС,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Регулировка света фар,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Сброс сервисного интервала,from,9.00,NULL,от 9 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Техническое обслуживание,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Техническое обслуживание,Экспресс замена моторного масла,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена блока управления топливным насосом,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена датчика давления топлива,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена датчика положения дроссельной заслонки,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена датчика температуры топлива,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена датчика уровня топлива,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена дроссельной заслонки,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена заливной горловины,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена крышки бензобака,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена масляной форсунки,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена насоса высокого давления,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена насоса подкачки топлива,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена пароотделителя,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена педали газа,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена подушки карбюратора,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена прокладки ТНВД,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена прокладок форсунки,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена распылителя,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена регулятора давления топлива,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена регулятора холостого хода,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена реле топливного насоса,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена ремкомплекта карбюратора,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена толкателя ТНВД,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена топливного бака,from,108.00,NULL,от 108 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена топливного насоса,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена троса газа,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена фильтра топливного насоса,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена форсунки,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена форсунки стеклоомывателя,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Замена шестерни ТНВД,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Программно отключение дроссельной заслонки,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Ремонт ТНВД,from,144.00,NULL,от 144 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Ремонт топливного бака,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Топливная система,Ремонт топливных форсунок,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена барабанных колодок,from,108.00,NULL,от 108 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена бачка тормозной жидкости,from,108.00,NULL,от 108 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена блока ABS,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена вакуумного усилителя,from,127.00,NULL,от 127 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена выключатель стоп сигнала,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена гильзы цилиндра,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена главного тормозного цилиндра,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена датчика АБС,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена индикатор износа колодок,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена колодок ручника,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена магнитного кольца ABS,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена моторчика ручника,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена направляющих суппорта,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена поршня суппорта,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена провода ABS,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена рабочего цилиндра сцепления,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена распределителя усилий,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена ремкомплекта главного цилиндра сцепления,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена ремкомплекта рабочего цилиндра сцепления,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена ремкомплекта суппорта,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена самоподводящего механизма барабанных тормозов,from,81.00,NULL,от 81 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена скобы суппорта,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена суппорта,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена суппортов,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена тормозной жидкости,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена тормозных барабанов,from,108.00,NULL,от 108 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена тормозных колодок,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена тормозных трубок,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена тормозных цилиндров,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена тормозных шлангов,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена троса ручника,from,127.00,NULL,от 127 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Замена цилиндра сцепления,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Осмотр тормозной системы,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Проверка тормозной жидкости,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Прокачка тормозной системы,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Профилактика и ремонт тормозных механизмов,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Регулировка ручного тормоза,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Ремонт ABS,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Ремонт Тормозной Системы,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Ремонт стояночного тормозного механизма,from,36.00,NULL,от 36 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Тормозная система,Ремонт суппортов,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Адаптация сцепления,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена МКПП,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена блока управления АКПП,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена венца маховика,from,270.00,NULL,от 270 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена возвратной вилки сцепления,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена втулки кулисы КПП,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена выжимного подшипника,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена гидротрансформатора,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена двухмассового маховика,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена жидкости сцепления,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена карданного вала,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена кольца синхронизатора,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена комплекта сцепления,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена корзины сцепления,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена крестовины кардана,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена маховика,from,180.00,NULL,от 180 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена направляющей втулки выжимного подшипника,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена поддон АКПП,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена подушки АКПП,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена подушки МКПП,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена подушки коробки передач,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена подушки раздаточной коробки,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена подушки редуктора,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена подшипника направляющего маховика,from,45.00,NULL,от 45 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена подшипника полуоси,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена полуоси,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена прокладки поддона АКПП,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена радиатор АКПП,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена радиатора МКПП,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена ремкомплекта кулисы КПП,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена ремкомплекта сектора привода сцепления,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена сальника КПП,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена сальника дифференциала,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена сальника первичного вала,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена сальника полуоси,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена сальника редуктора,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена сальника хвостовика,from,99.00,NULL,от 99 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена сцепления,from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена трипоида,from,108.00,NULL,от 108 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена троса КПП,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена троса спидометра,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена троса сцепления,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена тяги кулисы КПП,from,72.00,NULL,от 72 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена фильтра муфты Haldex,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена фланцевого вала,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена шланга сцепления,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Замена эластичной муфты кардана,from,63.00,NULL,от 63 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Прокачка сцепления,from,54.00,NULL,от 54 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Регулировка сцепления,from,108.00,NULL,от 108 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Ремонт DSG,from,270.00,NULL,от 270 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Ремонт МКПП (механической коробки передач),from,135.00,NULL,от 135 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Трансмиссия и сцепление,Ремонт карданного вала,from,108.00,NULL,от 108 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Шиномонтаж,Балансировка колеса (1-но колесо),from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+Эксперт Сервис,https://expservice.by/pricelist/,Шиномонтаж,Бортировка колес,from,18.00,NULL,от 18 BYN,,2026-12-04,Минск,BYN
+BelStekloExpert,https://belstekloexpert.by/ceny/,Автостекла,Замена заднего стекла,from,80.00,NULL,от 80 BYN,,2026-12-06,Минск,BYN
+Мобискар,https://mobiscar.by/tseny,Автостекла,Замена лобового стекла,from,110.00,NULL,от 110 BYN,,2026-12-06,Минск,BYN
+Мобискар,https://mobiscar.by/tseny,Автостекла,Замена бокового стекла,from,70.00,NULL,от 70 BYN,,2026-12-06,Минск,BYN
+Мобискар,https://mobiscar.by/tseny,Автостекла,Замена заднего стекла,from,100.00,NULL,от 100 BYN,,2026-12-06,Минск,BYN
+Автоконструктив,https://monoauto.by/services/avtokonstruktiv,Кузовные работы,Замена порога,from,210.00,NULL,от 210 BYN,,2026-12-06,Минск,BYN
+БелАстр,https://belastr.by/repair-door/,Покраска автомобиля,Покраска зеркала,from,72.00,NULL,от 72 BYN,,2026-12-06,Минск,BYN
+bezpokraski.by,https://bezpokraski.by/,PDR,Удаление вмятины от 10 см,from,80.00,NULL,от 80 BYN,за 1 вмятину; требуется физический размер,2026-12-06,Минск,BYN
+RePlast,https://replast.by/ahlightrem,Ремонт оптики,Ремонт креплений фар,from,50.00,NULL,от 50 BYN,по дефектовке креплений,2026-12-06,Минск,BYN
+СтандартКузов,https://standartkuzov.by/services/pokraska-avtomobiley,Покраска автомобиля,Крылья,from,400.00,NULL,от 400 BYN,,2026-12-06,Минск,BYN
+AVTOMONSTR,https://avtomonstr.by/body-repair,Ремонт бамперов,Ремонт бампера,from,50.00,NULL,от 50 BYN,,2026-12-06,Минск,BYN
+Drive911,https://drive911.by/Pokraska_avto_Minsk,Покраска автомобиля,Бампера,from,250.00,NULL,от 250 BYN,,2026-12-06,Минск,BYN
+БелАстр,https://belastr.by/repair-door/,Покраска автомобиля,Крылья,from,360.00,NULL,от 360 BYN,,2026-12-06,Минск,BYN
+СтандартКузов,https://standartkuzov.by/services/pokraska-avtomobiley,Покраска автомобиля,Двери,from,450.00,NULL,от 450 BYN,,2026-12-06,Минск,BYN
+AVTOMONSTR,https://avtomonstr.by/body-repair,Кузовные работы,Рихтовка элемента,from,50.00,NULL,от 50 BYN,,2026-12-06,Минск,BYN
+Автоконструктив,https://monoauto.by/services/avtokonstruktiv,Кузовные работы,Рихтовка капота,from,80.00,NULL,от 80 BYN,,2026-12-06,Минск,BYN
+Автоконструктив,https://monoauto.by/services/avtokonstruktiv,Кузовные работы,Замена заднего крыла,from,690.00,NULL,от 690 BYN,,2026-12-06,Минск,BYN
+bezpokraski.by,https://bezpokraski.by/,PDR,Удаление вмятины 3–10 см,from,40.00,NULL,от 40 BYN,за 1 вмятину; требуется физический размер,2026-12-06,Минск,BYN
+US Service,https://sto.usm.by/uslugi/pravka-diskov/,Ремонт дисков,Правка литого диска,from,50.00,NULL,от 50 BYN,требуется диагностика и тип диска,2026-12-06,Минск,BYN
+КАРПИ,https://karpi.by/pricing-list/,Полировка,Полировка одного элемента,listed,50.00,NULL,50 BYN,,2026-12-06,Минск,BYN
+Drive911,https://drive911.by/Pokraska_avto_Minsk,Кузовные работы,Рихтовка двери,from,150.00,NULL,от 150 BYN,,2026-12-06,Минск,BYN
+БелАстр,https://belastr.by/repair-door/,Покраска автомобиля,Крышка багажника,from,384.00,NULL,от 384 BYN,,2026-12-06,Минск,BYN
+Wild West,https://wildwest.by/rihtovka-kuzova/,Покраска автомобиля,Пороги,from,200.00,NULL,от 200 BYN,,2026-12-06,Минск,BYN
+СтандартКузов,https://standartkuzov.by/services/pokraska-avtomobiley,Покраска автомобиля,Крыша,from,450.00,NULL,от 450 BYN,,2026-12-06,Минск,BYN
+Автоконструктив,https://monoauto.by/services/avtokonstruktiv,Кузовные работы,Замена крышки багажника,from,290.00,NULL,от 290 BYN,,2026-12-06,Минск,BYN
+Автоконструктив,https://monoauto.by/services/avtokonstruktiv,Кузовные работы,Замена двери,from,280.00,NULL,от 280 BYN,,2026-12-06,Минск,BYN
+СтандартКузов,https://standartkuzov.by/services/pokraska-avtomobiley,Покраска автомобиля,Покраска заднего крыла,from,400.00,NULL,от 400 BYN,,2026-12-06,Минск,BYN
+СтандартКузов,https://standartkuzov.by/services/pokraska-avtomobiley,Покраска автомобиля,Крышка капота,from,550.00,NULL,от 550 BYN,,2026-12-06,Минск,BYN
+БелАстр,https://belastr.by/repair-door/,Покраска автомобиля,Крышка капота,from,540.00,NULL,от 540 BYN,,2026-12-06,Минск,BYN
+БелАстр,https://belastr.by/repair-door/,Покраска автомобиля,Покраска заднего крыла,from,360.00,NULL,от 360 BYN,,2026-12-06,Минск,BYN
+БелАстр,https://belastr.by/repair-door/,Покраска автомобиля,Крыша,from,720.00,NULL,от 720 BYN,,2026-12-06,Минск,BYN
+bezpokraski.by,https://bezpokraski.by/,PDR,Удаление вмятины до 3 см,from,20.00,NULL,от 20 BYN,за 1 вмятину; требуется физический размер,2026-12-06,Минск,BYN
+СтандартКузов,https://standartkuzov.by/services/pokraska-avtomobiley,Покраска автомобиля,Бампера,from,500.00,NULL,от 500 BYN,,2026-12-06,Минск,BYN
+СтандартКузов,https://standartkuzov.by/services/pokraska-avtomobiley,Покраска автомобиля,Крышка багажника,from,450.00,NULL,от 450 BYN,,2026-12-06,Минск,BYN
+БелАстр,https://belastr.by/repair-door/,Покраска автомобиля,Пороги,from,228.00,NULL,от 228 BYN,,2026-12-06,Минск,BYN

@@ -1,0 +1,15 @@
+# CPU PyTorch and torchvision are installed separately in Dockerfile.
+# Version ranges are provisional until the first successful local Docker build.
+fastapi>=0.115,<1
+uvicorn>=0.32,<1
+python-multipart>=0.0.18,<1
+pydantic>=2.10,<3
+psycopg[binary]>=3.2,<4
+python-dotenv>=1.0,<2
+Pillow>=10.4,<13
+lxml>=5.3,<7
+numpy>=1.26,<3
+ultralytics>=8.4,<9
+transformers>=4.45,<6
+safetensors>=0.4,<1
+playwright>=1.49,<2
