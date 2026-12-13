@@ -10,7 +10,7 @@ services:
       - ./database/init:/docker-entrypoint-initdb.d:ro
       - ./database/seed:/seed:ro
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      test: ["CMD-SHELL", 'pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"']
       interval: 5s
       timeout: 5s
       retries: 20
@@ -20,25 +20,31 @@ services:
     init: true
     environment:
       PGHOST: db
-      PGPORT: '5432'
+      PGPORT: "5432"
       PGDATABASE: ${PGDATABASE:-autoinspect}
       PGUSER: ${PGUSER:-autoinspect}
       PGPASSWORD: ${PGPASSWORD:?Set PGPASSWORD in .env}
-      AUTOINSPECT_HEADLESS: '1'
+      AUTOINSPECT_HEADLESS: "1"
       AUTOINSPECT_NLP_RULES_ONLY: ${AUTOINSPECT_NLP_RULES_ONLY:-0}
       AUTOINSPECT_MODELS_DIR: /app/models
       AUTOINSPECT_IMPORTS_DIR: /app/imports
     ports:
-      - '127.0.0.1:${APP_PORT:-8000}:8000'
+      - "127.0.0.1:${APP_PORT:-8000}:8000"
     volumes:
       - ./models:/app/models:ro
       - inspection_data:/app/imports
     depends_on:
       db:
         condition: service_healthy
-    shm_size: '512mb'
+    shm_size: "512mb"
     healthcheck:
-      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/openapi.json', timeout=5).close()"]
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/openapi.json', timeout=5).close()",
+        ]
       interval: 20s
       timeout: 10s
       retries: 10

@@ -1,46 +1,209 @@
 <!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light">
-  <title>AutoInspect AI</title>
-  <link rel="stylesheet" href="/inspection-style.css?v=20261213d">
-</head>
-<body>
-  <aside class="sidebar">
-    <a class="brand" href="/" aria-label="AutoInspect AI — главная"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-2 2-5h10l2 5 2 2v5h-2M5 17h14M5 17v2M19 17v2M5 10h14M7 14h2m6 0h2"/></svg></span><span>AutoInspect<span class="brand-ai"> AI</span></span></a>
-    <nav class="tabs" aria-label="Разделы"></nav>
-  </aside>
-  <header class="topbar">
-    <div id="current-title" class="current-title">Новый осмотр</div>
-    <div class="header-actions">
-      <button type="button" id="theme-toggle" class="icon-button" aria-label="Включить светлую тему" title="Включить светлую тему"></button>
-      <div class="account-wrap">
-        <button type="button" id="account-toggle" class="account-button" aria-label="Личный кабинет, гость" aria-expanded="false" aria-controls="account-menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4 20v-1a8 8 0 0 1 16 0v1"/></svg><span>Гость</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-        <div id="account-menu" class="account-menu hidden"><button type="button" data-cabinet="history">Мои осмотры</button><button type="button" data-cabinet="profile">Профиль</button><button type="button" disabled title="Вход в аккаунт пока не подключён">Выйти</button><p class="muted">Вход в аккаунт пока недоступен.</p></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>AutoInspect AI</title>
+    <link rel="stylesheet" href="/inspection-style.css?v=20261213d" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="AutoInspect AI — главная"
+        ><span class="brand-mark" aria-hidden="true"
+          ><svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M5 17H3v-5l2-2 2-5h10l2 5 2 2v5h-2M5 17h14M5 17v2M19 17v2M5 10h14M7 14h2m6 0h2"
+            /></svg></span
+        ><span>AutoInspect<span class="brand-ai"> AI</span></span></a
+      >
+      <nav class="tabs" aria-label="Разделы"></nav>
+    </aside>
+    <header class="topbar">
+      <div id="current-title" class="current-title">Новый осмотр</div>
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-button"
+          aria-label="Включить светлую тему"
+          title="Включить светлую тему"
+        ></button>
+        <div class="account-wrap">
+          <button
+            type="button"
+            id="account-toggle"
+            class="account-button"
+            aria-label="Личный кабинет, гость"
+            aria-expanded="false"
+            aria-controls="account-menu"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="8" r="3.5" />
+              <path d="M4 20v-1a8 8 0 0 1 16 0v1" /></svg
+            ><span>Гость</span
+            ><svg
+              class="chevron"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              aria-hidden="true"
+            >
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div id="account-menu" class="account-menu hidden">
+            <button type="button" data-cabinet="history">Мои осмотры</button
+            ><button type="button" data-cabinet="profile">Профиль</button
+            ><button
+              type="button"
+              disabled
+              title="Вход в аккаунт пока не подключён"
+            >
+              Выйти
+            </button>
+            <p class="muted">Вход в аккаунт пока недоступен.</p>
+          </div>
+        </div>
       </div>
-    </div>
-  </header>
-  <main>
-    <section id="import-compact" class="hidden"><div id="import-source"></div><button id="new-inspection" type="button">Новый осмотр</button></section>
-    <section id="import-card" class="home-card">
-      <div class="intro"><h1 id="import-title">Оцените автомобиль перед покупкой</h1><p id="intro-text">Загрузите объявление или фото — получите смету ремонта и цену</p></div>
-      <div class="import-actions">
-        <form id="form"><label for="url">Ссылка на объявление</label><div class="input-row"><input id="url" type="url" required placeholder="Вставьте ссылку на автомобиль"><button class="primary" id="run">Начать осмотр</button></div><p id="supported-sources" class="muted supported-sources"></p></form>
-        <button id="manual-toggle" type="button" aria-expanded="false" aria-controls="manual-form">Загрузить вручную</button>
-      </div>
-      <form id="manual-form" class="hidden"><div class="fields"><label>Название автомобиля<input id="manual-title" maxlength="180" required placeholder="Марка, модель, год"></label><label>Фотографии (до 20)<input id="manual-files" type="file" accept="image/jpeg,image/png" multiple></label></div><label>Описание автомобиля<textarea id="manual-text" rows="4" maxlength="20000" placeholder="Опишите повреждения и состояние автомобиля"></textarea></label><button class="primary" id="manual-run">Начать осмотр</button></form>
-      <p id="message" role="status" class="hidden"></p><button id="unsupported-manual" type="button" class="hidden">Загрузить вручную</button>
-      <div id="home-steps" class="home-steps" aria-label="Как это работает">
-        <div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 16v4h16v-4"/></svg><div><span class="step-number">Шаг 1</span><strong>Вставьте ссылку или фото</strong></div></div>
-        <div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M8 10.5l2 2 3.5-4"/></svg><div><span class="step-number">Шаг 2</span><strong>Проверьте найденные повреждения</strong></div></div>
-        <div class="step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2m4 0h2m-8 4h2m4 0h2"/></svg><div><span class="step-number">Шаг 3</span><strong>Получите смету и цену</strong></div></div>
-      </div>
-    </section>
-    <section id="body"></section>
-  </main>
-  <script src="/inspection-app.js?v=20261213d"></script>
-  <script src="/inspection-estimate.js?v=20261213d"></script>
-</body>
+    </header>
+    <main>
+      <section id="import-compact" class="hidden">
+        <div id="import-source"></div>
+        <button id="new-inspection" type="button">Новый осмотр</button>
+      </section>
+      <section id="import-card" class="home-card">
+        <div class="intro">
+          <h1 id="import-title">Оцените автомобиль перед покупкой</h1>
+          <p id="intro-text">
+            Загрузите объявление или фото — получите смету ремонта и цену
+          </p>
+        </div>
+        <div class="import-actions">
+          <form id="form">
+            <label for="url">Ссылка на объявление</label>
+            <div class="input-row">
+              <input
+                id="url"
+                type="url"
+                required
+                placeholder="Вставьте ссылку на автомобиль"
+              /><button class="primary" id="run">Начать осмотр</button>
+            </div>
+            <p id="supported-sources" class="muted supported-sources"></p>
+          </form>
+          <button
+            id="manual-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="manual-form"
+          >
+            Загрузить вручную
+          </button>
+        </div>
+        <form id="manual-form" class="hidden">
+          <div class="fields">
+            <label
+              >Название автомобиля<input
+                id="manual-title"
+                maxlength="180"
+                required
+                placeholder="Марка, модель, год" /></label
+            ><label
+              >Фотографии (до 20)<input
+                id="manual-files"
+                type="file"
+                accept="image/jpeg,image/png"
+                multiple
+            /></label>
+          </div>
+          <label
+            >Описание автомобиля<textarea
+              id="manual-text"
+              rows="4"
+              maxlength="20000"
+              placeholder="Опишите повреждения и состояние автомобиля"
+            ></textarea></label
+          ><button class="primary" id="manual-run">Начать осмотр</button>
+        </form>
+        <p id="message" role="status" class="hidden"></p>
+        <button id="unsupported-manual" type="button" class="hidden">
+          Загрузить вручную
+        </button>
+        <div id="home-steps" class="home-steps" aria-label="Как это работает">
+          <div class="step">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 16V3m-5 5 5-5 5 5M4 16v4h16v-4" />
+            </svg>
+            <div>
+              <span class="step-number">Шаг 1</span
+              ><strong>Вставьте ссылку или фото</strong>
+            </div>
+          </div>
+          <div class="step">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="10.5" cy="10.5" r="6.5" />
+              <path d="m16 16 5 5M8 10.5l2 2 3.5-4" />
+            </svg>
+            <div>
+              <span class="step-number">Шаг 2</span
+              ><strong>Проверьте найденные повреждения</strong>
+            </div>
+          </div>
+          <div class="step">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="5" y="3" width="14" height="18" rx="2" />
+              <path d="M8 7h8M8 12h2m4 0h2m-8 4h2m4 0h2" />
+            </svg>
+            <div>
+              <span class="step-number">Шаг 3</span
+              ><strong>Получите смету и цену</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="body"></section>
+    </main>
+    <script src="/inspection-app.js?v=20261213d"></script>
+    <script src="/inspection-estimate.js?v=20261213d"></script>
+  </body>
 </html>

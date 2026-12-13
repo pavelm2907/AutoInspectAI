@@ -1,4 +1,5 @@
 """Read public av.by pages in one ordinary Chromium session per valuation."""
+
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
 
@@ -21,13 +22,22 @@ def estimate_listing(title):
 
                 def read_page(url, limit):
                     try:
-                        response = page.goto(url, wait_until="domcontentloaded", timeout=25000)
+                        response = page.goto(
+                            url, wait_until="domcontentloaded", timeout=25000
+                        )
                     except Error as exc:
-                        raise OSError("Не удалось загрузить страницу каталога.") from exc
-                    if response is None or urlsplit(page.url).hostname != urlsplit(url).hostname:
+                        raise OSError(
+                            "Не удалось загрузить страницу каталога."
+                        ) from exc
+                    if (
+                        response is None
+                        or urlsplit(page.url).hostname != urlsplit(url).hostname
+                    ):
                         raise ValueError("Не получена страница каталога av.by.")
                     if response.status >= 400:
-                        raise HTTPError(url, response.status, response.status_text, {}, None)
+                        raise HTTPError(
+                            url, response.status, response.status_text, {}, None
+                        )
                     data = page.content().encode("utf-8")
                     if len(data) > limit:
                         raise ValueError("Страница превышает допустимый размер.")
@@ -41,8 +51,15 @@ def estimate_listing(title):
 
 
 def unavailable(message):
-    return {"status": "source_unavailable", "stage": "market_browser",
-            "error": message, "median_byn": None, "count": 0, "offers": []}
+    return {
+        "status": "source_unavailable",
+        "stage": "market_browser",
+        "error": message,
+        "median_byn": None,
+        "count": 0,
+        "offers": [],
+    }
+
 
 def compare_years(title, fetch):
     pages = {}
@@ -62,8 +79,12 @@ def compare_years(title, fetch):
     expanded = search(2)
     result = strict
     if expanded["count"] >= strict["count"]:
-        result = dict(expanded, match_mode="expanded_years", strict_count=strict["count"],
-                      strict_years=strict["years"])
+        result = dict(
+            expanded,
+            match_mode="expanded_years",
+            strict_count=strict["count"],
+            strict_years=strict["years"],
+        )
     if result["status"] == "too_few_offers":
         result["model_guide"] = build_guide(title, result, pages)
     return result

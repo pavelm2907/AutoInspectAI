@@ -21,7 +21,6 @@ from fastapi import FastAPI, HTTPException, UploadFile
 from PIL import Image, ImageOps, UnidentifiedImageError
 from ultralytics import YOLO
 
-
 app = FastAPI(title="AutoInspect AI")
 app.include_router(copart_router)
 
@@ -77,15 +76,17 @@ def predict_damage(image: Image.Image) -> list[dict]:
                 damage_ratio = round(overlap / part_area, 6) if part_area else None
                 part_instance = best_index
 
-        damages.append({
-            "class_name": damage.names[int(box.cls.item())],
-            "confidence": round(box.conf.item(), 4),
-            "polygon": polygon.tolist(),
-            "part_name": part_name,
-            "part_coverage": part_coverage,
-            "damage_ratio": damage_ratio,
-            "part_instance": part_instance,
-        })
+        damages.append(
+            {
+                "class_name": damage.names[int(box.cls.item())],
+                "confidence": round(box.conf.item(), 4),
+                "polygon": polygon.tolist(),
+                "part_name": part_name,
+                "part_coverage": part_coverage,
+                "damage_ratio": damage_ratio,
+                "part_instance": part_instance,
+            }
+        )
 
     return damages
 
@@ -106,11 +107,15 @@ def predict(file: UploadFile):
         "damages": damages,
     }
 
+
 from PIL import ImageDraw
 
 
-@app.post("/predict/preview", response_class=Response,
-          responses={200: {"content": {"image/png": {}}}})
+@app.post(
+    "/predict/preview",
+    response_class=Response,
+    responses={200: {"content": {"image/png": {}}}},
+)
 def predict_preview(file: UploadFile):
     try:
         with Image.open(file.file, formats=("JPEG", "PNG")) as source:
@@ -142,6 +147,7 @@ def predict_preview(file: UploadFile):
     image.save(buffer, format="PNG")
     return Response(content=buffer.getvalue(), media_type="image/png")
 
+
 @app.post("/predict/batch")
 def predict_batch(
     files: Annotated[
@@ -157,21 +163,26 @@ def predict_batch(
         except HTTPException as exc:
             if exc.status_code != 400:
                 raise
-            results.append({
-                "filename": file.filename,
-                "error": exc.detail,
-            })
+            results.append(
+                {
+                    "filename": file.filename,
+                    "error": exc.detail,
+                }
+            )
             continue
 
-        results.append({
-            "filename": file.filename,
-            **result,
-        })
+        results.append(
+            {
+                "filename": file.filename,
+                **result,
+            }
+        )
 
     return {
         "image_count": len(files),
         "results": results,
     }
+
 
 @app.get("/repair/prices")
 def search_repair_prices(q: str = Query(min_length=2, max_length=100)):
@@ -198,10 +209,12 @@ def search_repair_prices(q: str = Query(min_length=2, max_length=100)):
             rows = connection.execute(sql, (term, term)).fetchall()
     except psycopg.OperationalError as exc:
         raise HTTPException(
-            503, "Не удалось подключиться к PostgreSQL. Проверь запуск сервера и параметры подключения."
+            503,
+            "Не удалось подключиться к PostgreSQL. Проверь запуск сервера и параметры подключения.",
         ) from exc
 
     return {"query": term, "count": len(rows), "results": rows}
+
 
 from raw2k_import import Raw2kRequest, import_lot
 
@@ -219,14 +232,19 @@ class RepairAdviceRequest(BaseModel):
 @app.post("/repair/recommend")
 def recommend_repairs(request: RepairAdviceRequest):
     rows = recommend(request.damage_report, request.photos)
-    wanted = {(row.get("part_code"), op["code"])
-              for row in rows for op in row["operations"]}
+    wanted = {
+        (row.get("part_code"), op["code"]) for row in rows for op in row["operations"]
+    }
     try:
         tariffs = load_auto_tariffs(wanted)
     except psycopg.Error:
         for row in rows:
             for op in row["operations"]:
-                op.update(tariffs=[], chosen=-1, note="Автоподбор недоступен: ошибка PostgreSQL. Повтори или выбери тариф вручную.")
+                op.update(
+                    tariffs=[],
+                    chosen=-1,
+                    note="Автоподбор недоступен: ошибка PostgreSQL. Повтори или выбери тариф вручную.",
+                )
         return {"rows": rows, "tariff_status": "database_error"}
     return {"rows": enrich(rows, tariffs), "tariff_status": "ok"}
 
@@ -247,8 +265,9 @@ def load_auto_tariffs(wanted):
           )
         ORDER BY category, operation_name, provider, source_price
     """
-    with psycopg.connect(dbname=DB_NAME, connect_timeout=5,
-                         row_factory=dict_row) as connection:
+    with psycopg.connect(
+        dbname=DB_NAME, connect_timeout=5, row_factory=dict_row
+    ) as connection:
         return connection.execute(sql, (list(categories), list(names))).fetchall()
 
 

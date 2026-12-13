@@ -1,4 +1,5 @@
 """Ориентир по предложениям первой страницы av.by."""
+
 from collections import Counter
 from urllib.parse import parse_qs
 import json
@@ -8,7 +9,6 @@ from urllib.error import HTTPError
 from urllib.parse import urljoin, urlsplit
 
 from lxml import etree, html
-
 
 # Явные соответствия предотвращают поиск другой модели по догадке.
 MODELS = {
@@ -30,7 +30,21 @@ def content(element):
     return " ".join(" ".join(element.itertext()).split())
 
 
-MULTIWORD = ['renault samsung', 'dongfeng honda', 'shenlan deepal', 'mercedes benz', 'aston martin', 'iran khodro', 'rolls royce', 'alfa romeo', 'great wall', 'land rover', 'lada ваз', 'li auto', 'lynk co']
+MULTIWORD = [
+    "renault samsung",
+    "dongfeng honda",
+    "shenlan deepal",
+    "mercedes benz",
+    "aston martin",
+    "iran khodro",
+    "rolls royce",
+    "alfa romeo",
+    "great wall",
+    "land rover",
+    "lada ваз",
+    "li auto",
+    "lynk co",
+]
 
 
 def normalized(value):
@@ -49,16 +63,22 @@ def model_path(title, fetch):
         return None
     # Match the longest model first (Golf Plus before Golf).
     # Common multi-word makes have a single directory in the av.by catalogue.
-    make = next((name for name in MULTIWORD if prefix(vehicle, name)), vehicle.split()[0])
+    make = next(
+        (name for name in MULTIWORD if prefix(vehicle, name)), vehicle.split()[0]
+    )
     brand = make.replace(" ", "-")
-    page = html.fromstring(fetch("https://cars.av.by/" + brand, 8_000_000),
-                           parser=html.HTMLParser(encoding="utf-8"))
+    page = html.fromstring(
+        fetch("https://cars.av.by/" + brand, 8_000_000),
+        parser=html.HTMLParser(encoding="utf-8"),
+    )
     candidates = []
-    tail = vehicle[len(make):].strip()
+    tail = vehicle[len(make) :].strip()
     for link in page.xpath("//a[@href]"):
         target = urlsplit(urljoin("https://cars.av.by/", link.get("href")))
         path = target.path.strip("/")
-        if target.hostname != "cars.av.by" or not re.fullmatch(re.escape(brand) + r"/[a-z0-9-]+", path):
+        if target.hostname != "cars.av.by" or not re.fullmatch(
+            re.escape(brand) + r"/[a-z0-9-]+", path
+        ):
             continue
         slug = path.split("/")[1]
         label = normalized(re.sub(r"\s+[\d\s]+$", "", content(link)))
@@ -75,8 +95,11 @@ def model_path(title, fetch):
             options = state["propertyMap"]["brands"]["value"][0]["model"]["options"]
         except (ValueError, KeyError, IndexError, TypeError):
             continue
-        matches = [o["label"] for o in options if isinstance(o.get("label"), str)
-                   and prefix(tail, normalized(o["label"]))]
+        matches = [
+            o["label"]
+            for o in options
+            if isinstance(o.get("label"), str) and prefix(tail, normalized(o["label"]))
+        ]
         if matches:
             label = max(matches, key=lambda x: len(normalized(x)))
             slug = re.sub(r"[^a-z0-9]+", "-", label.casefold()).strip("-")
@@ -86,10 +109,17 @@ def model_path(title, fetch):
 
 
 def market_estimate(title, fetch, radius=1):
-    result = {"status": "unsupported_vehicle", "count": 0, "median_byn": None, "offers": []}
+    result = {
+        "status": "unsupported_vehicle",
+        "count": 0,
+        "median_byn": None,
+        "offers": [],
+    }
     title = " ".join(title.casefold().split())
     year_match = re.search(r"\b(?:19|20)\d{2}\b", title)
-    model = next((name for name in MODELS if re.search(r"\b" + name + r"\b", title)), None)
+    model = next(
+        (name for name in MODELS if re.search(r"\b" + name + r"\b", title)), None
+    )
     if not year_match:
         return result
 
@@ -102,22 +132,36 @@ def market_estimate(title, fetch, radius=1):
         try:
             resolved = model_path(title, fetch)
         except (OSError, ValueError, etree.ParserError) as exc:
-            return dict(result, status="source_unavailable", stage="model_catalog", error=str(exc))
+            return dict(
+                result,
+                status="source_unavailable",
+                stage="model_catalog",
+                error=str(exc),
+            )
         if not resolved:
             return dict(result, status="model_not_matched", title=title)
         relative, model = resolved
         path = "/" + relative
     url = "https://cars.av.by" + path
-    result.update(search_url=url, model=model, years=[year-radius, year+radius], engine_l=liters)
+    result.update(
+        search_url=url,
+        model=model,
+        years=[year - radius, year + radius],
+        engine_l=liters,
+    )
     offers = {}
     stats = Counter()
     result["diagnostics"] = stats
     diesel = bool(re.search(r"\btdi\b", title, re.I))
     for page_number in range(1, 13):
         try:
-            doc = html.fromstring(fetch(url, 8_000_000), parser=html.HTMLParser(encoding="utf-8"))
+            doc = html.fromstring(
+                fetch(url, 8_000_000), parser=html.HTMLParser(encoding="utf-8")
+            )
         except (OSError, ValueError, etree.ParserError) as exc:
-            result.update(status="source_unavailable", error=str(exc), stop_reason="source_error")
+            result.update(
+                status="source_unavailable", error=str(exc), stop_reason="source_error"
+            )
             break
         cards = nodes(doc, "listing-item")
         if not cards:
@@ -132,9 +176,12 @@ def market_estimate(title, fetch, radius=1):
             break
         for href in doc.xpath("//a[@href]/@href"):
             target = urlsplit(urljoin(url, href))
-            if (target.scheme == "https" and target.netloc == "cars.av.by"
-                    and target.path in (path, "/filter")
-                    and parse_qs(target.query).get("page") == [str(page_number + 1)]):
+            if (
+                target.scheme == "https"
+                and target.netloc == "cars.av.by"
+                and target.path in (path, "/filter")
+                and parse_qs(target.query).get("page") == [str(page_number + 1)]
+            ):
                 url = target.geturl()
                 break
         else:
@@ -144,7 +191,10 @@ def market_estimate(title, fetch, radius=1):
         result["stop_reason"] = "page_limit"
     result.update(count=len(offers), offers=list(offers.values()))
     if len(offers) >= 3:
-        result.update(status="ok", median_byn=median(item["price_byn"] for item in offers.values()))
+        result.update(
+            status="ok",
+            median_byn=median(item["price_byn"] for item in offers.values()),
+        )
     return result
 
 
@@ -152,24 +202,32 @@ def collect_offers(cards, url, path, year, liters, offers, stats, radius, diesel
     for card in cards:
         links = nodes(card, "listing-item__link")
         params = nodes(card, "listing-item__params")
-        prices = nodes(card, "listing-item__price-primary") or nodes(card, "listing-item__price")
+        prices = nodes(card, "listing-item__price-primary") or nodes(
+            card, "listing-item__price"
+        )
         if not (links and params and prices):
             stats["missing_fields"] += 1
             continue
         target = urlsplit(urljoin(url, links[0].get("href", "")))
-        if target.hostname != "cars.av.by" or not re.fullmatch(path + r"/\d+/?", target.path):
+        if target.hostname != "cars.av.by" or not re.fullmatch(
+            path + r"/\d+/?", target.path
+        ):
             continue
         details = content(params[0]).lower()
         listed_year = re.search(r"\b(\d{4})\s*г\.", details)
         volume = re.search(r"\b(\d+(?:[.,]\d+)?)\s*л\b", details)
-        amount = re.fullmatch(r"([\d ]+)\s*(?:руб\.?|р\.|BYN|Br)", content(prices[0]), re.I)
+        amount = re.fullmatch(
+            r"([\d ]+)\s*(?:руб\.?|р\.|BYN|Br)", content(prices[0]), re.I
+        )
         if not listed_year or abs(int(listed_year[1]) - year) > radius:
             stats["year_mismatch_or_missing"] += 1
             continue
         if not amount:
             stats["unreadable_price"] += 1
             continue
-        if liters is not None and (not volume or float(volume[1].replace(",", ".")) != liters):
+        if liters is not None and (
+            not volume or float(volume[1].replace(",", ".")) != liters
+        ):
             stats["engine_mismatch_or_missing"] += 1
             continue
         if diesel and "дизел" not in details:
@@ -178,4 +236,6 @@ def collect_offers(cards, url, path, year, liters, offers, stats, radius, diesel
         link = "https://cars.av.by" + target.path.rstrip("/")
         price = int(amount[1].replace(" ", ""))
         if price > 0:
-            offers[link] = dict(url=link, title=content(links[0]), details=details, price_byn=price)
+            offers[link] = dict(
+                url=link, title=content(links[0]), details=details, price_byn=price
+            )

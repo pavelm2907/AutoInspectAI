@@ -22,19 +22,19 @@
 
 `pricingAPI` в app.js — точка подключения. Серверные маршруты для тарифов и запчастей уже используются; остальные методы пока возвращают null, если данных нет. Ниже предлагаемая схема будущих файлов CSV (UTF-8, заголовок в первой строке, ISO-дата YYYY-MM-DD, десятичная точка). Это описание формата, НЕ готовые тарифы или данные. Новых файлов цен не добавлено.
 
-| Метод | Файл / источник | Поля |
-|---|---|---|
-| `getDeliveryDefault(route)` | delivery.csv | route_id, origin, destination, amount, currency, checked_on, source_url |
+| Метод                            | Файл / источник                   | Поля                                                                                                                                                          |
+| -------------------------------- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `getDeliveryDefault(route)`      | delivery.csv                      | route_id, origin, destination, amount, currency, checked_on, source_url                                                                                       |
 | `calcCustoms(car, customsValue)` | официальные правила / калькулятор | vehicle_year, engine_cc, customs_value, currency, effective_date; сервер должен вычислять сумму по действующим правилам, а не подставлять произвольную ставку |
-| `calcUtilFee(car)` | официальные правила / калькулятор | категория авто, возраст, объём двигателя, применимые льготы, effective_date; сервер возвращает проверенную сумму |
-| `getOtherFeesDefault()` | other_fees.csv | fee_id, name, amount, currency, checked_on, source_url |
-| `getExchangeRate(currency,date)` | exchange_rates.csv или НБРБ | currency, rate_byn, date, source_url; rate_byn в BYN за одну единицу валюты, с учётом номинала источника |
+| `calcUtilFee(car)`               | официальные правила / калькулятор | категория авто, возраст, объём двигателя, применимые льготы, effective_date; сервер возвращает проверенную сумму                                              |
+| `getOtherFeesDefault()`          | other_fees.csv                    | fee_id, name, amount, currency, checked_on, source_url                                                                                                        |
+| `getExchangeRate(currency,date)` | exchange_rates.csv или НБРБ       | currency, rate_byn, date, source_url; rate_byn в BYN за одну единицу валюты, с учётом номинала источника                                                      |
 
 Обычный ответ адаптера: `{amount, currency, date}`, курс: `{rate_byn, date}`, отсутствие данных: `null`. Таможенные функции требуют отдельной реализации с подтверждёнными актуальными правилами; универсального CSV ставок пока нет. Для профиля, истории и скачивания отчёта требуются отдельные серверные маршруты. В приложении эти возможности остаются заглушками.
 
 ## Тестирование
 
-Синтаксис JS проверяется `node --check frontend/app.js` и `node --check frontend/estimate.js`. Браузерный сценарий: `python tests/test_desktop_interface.py` (Playwright и Chromium нужны только для тестов). `TEST_WIDTH` позволяет установить ширину. `CHROMIUM_PATH` — путь к Chromium. Тест использует замоканные HTTP-ответы, включая тарифы, Bamper.by, импорт и рекомендации, и проверяет, что реальные адаптеры обращаются к нужным маршрутам. Курс тестируется как явно демонстрационная фикстура. Приложение на реальной БД и площадках необходимо проверить локально. 
+Синтаксис JS проверяется `node --check frontend/app.js` и `node --check frontend/estimate.js`. Браузерный сценарий: `python tests/test_desktop_interface.py` (Playwright и Chromium нужны только для тестов). `TEST_WIDTH` позволяет установить ширину. `CHROMIUM_PATH` — путь к Chromium. Тест использует замоканные HTTP-ответы, включая тарифы, Bamper.by, импорт и рекомендации, и проверяет, что реальные адаптеры обращаются к нужным маршрутам. Курс тестируется как явно демонстрационная фикстура. Приложение на реальной БД и площадках необходимо проверить локально.
 
 ## Обновление: сторона детали и ссылки Bamper.by
 

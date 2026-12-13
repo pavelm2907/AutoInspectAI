@@ -23,20 +23,26 @@ def inspection_photo(lot: str, name: str):
 
 @app.get("/inspection-estimate.js", include_in_schema=False)
 def estimate_script():
-    return FileResponse(FRONTEND_DIR / "estimate.js",
-                        media_type="application/javascript")
+    return FileResponse(
+        FRONTEND_DIR / "estimate.js", media_type="application/javascript"
+    )
+
 
 # Public parts catalogue endpoint, independent of PostgreSQL and YOLO inference.
 from bamper_routes import router as bamper_router
+
 app.include_router(bamper_router)
 
 from nlp_routes import router as nlp_router
+
 app.include_router(nlp_router)
 
-@app.get('/inspection-style.css', include_in_schema=False)
-def inspection_style():
-    return FileResponse(FRONTEND_DIR / 'style.css', media_type='text/css')
 
-@app.get('/inspection-app.js', include_in_schema=False)
+@app.get("/inspection-style.css", include_in_schema=False)
+def inspection_style():
+    return FileResponse(FRONTEND_DIR / "style.css", media_type="text/css")
+
+
+@app.get("/inspection-app.js", include_in_schema=False)
 def inspection_app_script():
-    return FileResponse(FRONTEND_DIR / 'app.js', media_type='application/javascript')
+    return FileResponse(FRONTEND_DIR / "app.js", media_type="application/javascript")

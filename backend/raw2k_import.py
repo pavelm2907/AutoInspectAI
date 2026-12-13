@@ -1,4 +1,5 @@
 """Импорт одной публичной карточки RAW2K."""
+
 from market_browser import estimate_listing
 from config import IMPORTS_DIR
 
@@ -24,8 +25,13 @@ class Raw2kRequest(BaseModel):
 
 
 ROOT = IMPORTS_DIR / "raw2k"
-LOT = re.compile(r"https://(?:www\.)?raw2k\.co\.uk/vehicle-auctions/[a-zA-Z0-9_-]+-([0-9]+)/?")
-PHOTO = re.compile(r"https://cdn\.raw2k\.co\.uk/[^?#]*uploads/(?:agent_portal|atf_vehicles)/[^?#]+\.jpe?g(?:\?[^#]*)?", re.I)
+LOT = re.compile(
+    r"https://(?:www\.)?raw2k\.co\.uk/vehicle-auctions/[a-zA-Z0-9_-]+-([0-9]+)/?"
+)
+PHOTO = re.compile(
+    r"https://cdn\.raw2k\.co\.uk/[^?#]*uploads/(?:agent_portal|atf_vehicles)/[^?#]+\.jpe?g(?:\?[^#]*)?",
+    re.I,
+)
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -71,7 +77,9 @@ def import_lot(url, predict_damage):
         raise HTTPException(502, "Не удалось прочитать страницу RAW2K.") from exc
 
     title = doc.xpath("normalize-space(//h1)")
-    if not title or not re.search(r"Lot\s+No\s*:\s*" + lot + r"\b", " ".join(doc.itertext()), re.I):
+    if not title or not re.search(
+        r"Lot\s+No\s*:\s*" + lot + r"\b", " ".join(doc.itertext()), re.I
+    ):
         raise HTTPException(502, "На странице не найдена карточка запрошенного лота.")
     report = None
     for heading in doc.xpath("//h2|//h3|//h4|//h5|//h6"):
@@ -90,7 +98,13 @@ def import_lot(url, predict_damage):
                     urls[photo] = None
 
     if not urls:
-        raise HTTPException(502, {"lot": lot, "message": "В карточке RAW2K не найдены ссылки на фотографии поддерживаемого формата."})
+        raise HTTPException(
+            502,
+            {
+                "lot": lot,
+                "message": "В карточке RAW2K не найдены ссылки на фотографии поддерживаемого формата.",
+            },
+        )
 
     folder = ROOT / lot / "photos"
     folder.mkdir(parents=True, exist_ok=True)
@@ -111,13 +125,32 @@ def import_lot(url, predict_damage):
         write_atomic(folder / filename, raw)
         with image:
             damages = predict_damage(image)
-            results.append({"filename": filename, "source_url": photo, "width": image.width,
-                            "height": image.height, "count": len(damages), "damages": damages})
+            results.append(
+                {
+                    "filename": filename,
+                    "source_url": photo,
+                    "width": image.width,
+                    "height": image.height,
+                    "count": len(damages),
+                    "damages": damages,
+                }
+            )
         seen.add(filename)
-    result = {"lot": lot, "source_url": url, "title": title, "damage_report": report,
-              "photo_count": len(results), "photos": results, "errors": errors}
+    result = {
+        "lot": lot,
+        "source_url": url,
+        "title": title,
+        "damage_report": report,
+        "photo_count": len(results),
+        "photos": results,
+        "errors": errors,
+    }
     if not results:
-        raise HTTPException(502, {"message": "Не удалось получить фотографии.", "errors": errors})
+        raise HTTPException(
+            502, {"message": "Не удалось получить фотографии.", "errors": errors}
+        )
     result["market"] = estimate_listing(title)
-    write_atomic(folder.parent / "listing.json", json.dumps(result, ensure_ascii=False).encode())
+    write_atomic(
+        folder.parent / "listing.json", json.dumps(result, ensure_ascii=False).encode()
+    )
     return result
